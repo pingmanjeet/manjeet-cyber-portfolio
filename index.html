@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manjeet | Cybersecurity Portfolio</title>
+  <meta name="description" content="Cybersecurity portfolio: SOC projects, SIEM labs, detections, and incident response notes." />
+  <style>
+    :root{
+      --bg:#0b0f19; --card:#111827; --muted:#9ca3af; --text:#e5e7eb;
+      --accent:#60a5fa; --border:#1f2937;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background: radial-gradient(1200px 600px at 20% 0%, #111c3a 0%, var(--bg) 60%);
+      color:var(--text); line-height:1.55;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1000px; margin:0 auto; padding:28px 16px 60px}
+    header{
+      display:flex; gap:16px; align-items:flex-start; justify-content:space-between;
+      padding:18px; border:1px solid var(--border); background:rgba(17,24,39,.72);
+      border-radius:16px; backdrop-filter: blur(6px);
+    }
+    .title{margin:0 0 6px; font-size:28px}
+    .subtitle{margin:0; color:var(--muted)}
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+    .chip{
+      border:1px solid var(--border); padding:6px 10px; border-radius:999px;
+      color:#d1d5db; font-size:13px; background:rgba(31,41,55,.5)
+    }
+    .grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:14px; margin-top:14px}
+    @media (max-width: 860px){ .grid{grid-template-columns:1fr} header{flex-direction:column} }
+    .card{
+      padding:16px; border:1px solid var(--border); background:rgba(17,24,39,.72);
+      border-radius:16px;
+    }
+    h2{margin:0 0 10px; font-size:18px}
+    p{margin:0 0 10px}
+    .muted{color:var(--muted)}
+    ul{margin:10px 0 0 18px}
+    li{margin:6px 0}
+    .btnrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px; border-radius:12px; border:1px solid var(--border);
+      background:rgba(31,41,55,.55); color:var(--text);
+    }
+    .btn:hover{border-color:#334155; text-decoration:none}
+    .projects{display:grid; gap:12px}
+    .project{
+      padding:14px; border:1px solid var(--border); border-radius:14px;
+      background:rgba(31,41,55,.35)
+    }
+    .project h3{margin:0 0 6px; font-size:16px}
+    .project .meta{font-size:13px; color:var(--muted); margin-bottom:8px}
+    footer{margin-top:16px; color:var(--muted); font-size:13px; text-align:center}
+    .tag{font-size:12px; color:#cbd5e1; padding:2px 8px; border:1px solid var(--border); border-radius:999px}
+    .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 class="title">Manjeet Singh</h1>
+        <p class="subtitle">Cybersecurity (SOC) Portfolio • Calgary, AB</p>
+
+        <div class="chips">
+          <span class="chip">SOC / Blue Team</span>
+          <span class="chip">SIEM (Elastic / Splunk)</span>
+          <span class="chip">Threat Detection</span>
+          <span class="chip">Incident Response</span>
+          <span class="chip">Ubuntu / Home Lab</span>
+        </div>
+
+        <div class="btnrow">
+          <!-- UPDATE these links -->
+          <a class="btn" href="https://www.linkedin.com/in/singhhacks/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email</a>
+          <a class="btn" href="YOUR_RESUME_LINK.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </div>
+
+      <div class="card" style="min-width:260px">
+        <h2>Quick Info</h2>
+        <p class="muted">I’m focused on entry-level SOC roles.</p>
+        <ul>
+          <li><b>Strengths:</b> log analysis, triage, documentation</li>
+          <li><b>Tools:</b> Elastic, Splunk, Windows Event Logs, Sysmon</li>
+          <li><b>Also:</b> basic networking, firewall concepts</li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>About</h2>
+        <p>
+          I’m a Calgary-based cybersecurity learner focused on SOC and security operations.
+          I like hands-on work: log ingestion, alert triage, basic threat hunting, and writing clean documentation.
+          I’m building a portfolio of practical projects around SIEM, detections, and incident response using a home lab on Ubuntu.
+        </p>
+        <p class="muted">
+          Goal: land an entry-level SOC Analyst role and contribute to real incidents while learning fast.
+        </p>
+      </section>
+
+      <aside class="card">
+        <h2>Skills</h2>
+        <ul>
+          <li>Alert triage & investigation workflow</li>
+          <li>SIEM setup, parsing, dashboards</li>
+          <li>Detection rules mapped to MITRE ATT&CK (learning)</li>
+          <li>Basic incident reporting and evidence notes</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="card" style="margin-top:14px">
+      <h2>Featured Projects</h2>
+      <div class="projects">
+
+        <!-- PROJECT 1 -->
+        <div class="project">
+          <h3>Elastic SIEM Home Lab (Log Ingestion + Alerts)</h3>
+          <div class="meta">Ubuntu • Elastic Agent • Basic detections</div>
+          <p class="muted">
+            Built a small lab to ingest endpoint logs and validate alerts. Includes setup notes, screenshots, and what I learned.
+          </p>
+          <div class="tags">
+            <span class="tag">Elastic</span><span class="tag">Ubuntu</span><span class="tag">SIEM</span>
+          </div>
+          <p style="margin-top:10px">
+            <a href="YOUR_PROJECT_LINK" target="_blank" rel="noreferrer">View project →</a>
+          </p>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project">
+          <h3>Splunk Detection Mini Project (Rules + Dashboard)</h3>
+          <div class="meta">Splunk • Searches • Dashboard</div>
+          <p class="muted">
+            Created a small set of detections, alert actions, and a dashboard to show what’s happening in the environment.
+          </p>
+          <div class="tags">
+            <span class="tag">Splunk</span><span class="tag">Detection</span><span class="tag">Dashboard</span>
+          </div>
+          <p style="margin-top:10px">
+            <a href="YOUR_PROJECT_LINK" target="_blank" rel="noreferrer">View project →</a>
+          </p>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project">
+          <h3>Incident Report Samples (SOC-style Writing)</h3>
+          <div class="meta">Documentation • Triage notes • Clear timelines</div>
+          <p class="muted">
+            Short incident reports showing timeline, observations, evidence links, and next actions.
+          </p>
+          <div class="tags">
+            <span class="tag">IR</span><span class="tag">Documentation</span><span class="tag">Triage</span>
+          </div>
+          <p style="margin-top:10px">
+            <a href="YOUR_PROJECT_LINK" target="_blank" rel="noreferrer">View project →</a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <h2>Certifications</h2>
+      <ul>
+        <li>CompTIA Security+</li>
+        <li>Qualys VMDR (Foundations / Intro)</li>
+        <li>Fortinet Certified Fundamentals in Cybersecurity</li>
+      </ul>
+      <p class="muted">Update this list anytime you add more.</p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Manjeet Singh • Built with simple HTML • Hosted on GitHub Pages
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
